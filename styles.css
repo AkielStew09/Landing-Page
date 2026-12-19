@@ -1,5 +1,8 @@
 :root {
     --darko: #1F2937;
+    --mainText: #F9FAF8;
+    --secondaryText: #E5E7EB;
+    --dapurpp: #3882F6;
 }
 
 * {
@@ -9,4 +12,83 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    list-style: none;
+}
+
+.header {
+    background-color: var(--darko);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1em;
+}
+
+.logoText {
+    font-size: 24px;
+    color: var(--mainText);
+    font-weight: bold;
+}
+
+.navLinks {
+    color: var(--secondaryText);
+    display: flex;
+    gap: 1em;
+}
+
+.hero {
+    background-color: var(--darko);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.7em 15em;
+}
+
+.invisibleHeroContainer {
+    display: flex;
+    /* height: 19em; */
+    /* width: 50em; */
+}
+
+.invisibleHeroContainer>* {
+    flex: 1;
+    max-height: 231px;
+}
+
+.heroTitle {
+    font-size: 40px;
+    color: var(--mainText);
+}
+
+.heroDescription {
+    font-size: 18px;
+    color: var(--secondaryText);
+}
+
+.heroButton {
+    border: none;
+    background-color: var(--dapurpp);
+    color: var(--mainText);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 0.4em;
+    padding: 0.4em 1.6em;
+    margin: 0.9em 0;
+}
+
+.heroImgContainer {
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroImg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.randomInfoContainer {
+    background-color: var(--mainText);
+    display: flex;
+    flex-direction: column;
 }
