@@ -2,7 +2,7 @@
     --darko: #1F2937;
     --mainText: #F9FAF8;
     --secondaryText: #E5E7EB;
-    --dapurpp: #3882F6;
+    --ourblue: #3882F6;
 }
 
 * {
@@ -26,13 +26,14 @@
 .logoText {
     font-size: 24px;
     color: var(--mainText);
-    font-weight: bold;
+    font-weight: 900;
 }
 
 .navLinks {
     color: var(--secondaryText);
     display: flex;
     gap: 1em;
+    font-size: 18px;
 }
 
 .hero {
@@ -40,7 +41,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 3.7em 15em;
+    padding: 6em 15em;
 }
 
 .invisibleHeroContainer {
@@ -66,10 +67,10 @@
 
 .heroButton {
     border: none;
-    background-color: var(--dapurpp);
+    background-color: var(--ourblue);
     color: var(--mainText);
     font-size: 18px;
-    font-weight: bold;
+    font-weight: 900;
     border-radius: 0.4em;
     padding: 0.4em 1.6em;
     margin: 0.9em 0;
@@ -87,8 +88,61 @@
     max-height: 100%;
 }
 
-.randomInfoContainer {
+.infoContainer {
     background-color: var(--mainText);
+    padding: 4em 0;
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 4em;
+}
+
+.infoTitle {
+    font-size: 36px;
+    color: var(--darko);
+}
+
+.cardGroup {
+    display: flex;
+    justify-content: center;
+    width: 65%;
+    text-align: center;
+    gap: 1.6em;
+}
+
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card {
+    border: 4px solid var(--ourblue);
+    border-radius: 1em;
+    width: 13em;
+    height: 13em;
+    margin: 0 0 0.8em 0;
+}
+
+.cardDescription {
+    font-size: 18px;
+    /* color: var(--secondaryText); */
+}
+
+.quoteDiv {
+    background-color: var(--secondaryText);
+}
+
+.quoteText {
+    font-size: 36px;
+    color: var(--darko);
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quoteSource {
+    color: var(--darko);
+    font-weight: 900;
+    font-size: 18px;
 }
