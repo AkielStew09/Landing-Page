@@ -3,6 +3,7 @@
     --mainText: #F9FAF8;
     --secondaryText: #E5E7EB;
     --ourblue: #3882F6;
+    --smallTextSize: 18px;
 }
 
 * {
@@ -33,7 +34,7 @@
     color: var(--secondaryText);
     display: flex;
     gap: 1em;
-    font-size: 18px;
+    font-size: var(--smallTextSize);
 }
 
 .hero {
@@ -41,7 +42,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 6em 15em;
+    padding: 8em 15em;
 }
 
 .invisibleHeroContainer {
@@ -61,15 +62,16 @@
 }
 
 .heroDescription {
-    font-size: 18px;
+    font-size: var(--smallTextSize);
     color: var(--secondaryText);
+    width: 90%;
 }
 
 .heroButton {
     border: none;
     background-color: var(--ourblue);
     color: var(--mainText);
-    font-size: 18px;
+    font-size: var(--smallTextSize);
     font-weight: 900;
     border-radius: 0.4em;
     padding: 0.4em 1.6em;
@@ -90,7 +92,7 @@
 
 .infoContainer {
     background-color: var(--mainText);
-    padding: 4em 0;
+    padding: 2.4em 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -120,18 +122,19 @@
 .card {
     border: 4px solid var(--ourblue);
     border-radius: 1em;
-    width: 13em;
-    height: 13em;
+    width: 100%;
+    aspect-ratio: 1;
     margin: 0 0 0.8em 0;
 }
 
 .cardDescription {
-    font-size: 18px;
+    font-size: var(--smallTextSize);
     /* color: var(--secondaryText); */
 }
 
 .quoteDiv {
     background-color: var(--secondaryText);
+    padding: 7em 14em;
 }
 
 .quoteText {
@@ -144,5 +147,25 @@
 .quoteSource {
     color: var(--darko);
     font-weight: 900;
-    font-size: 18px;
+    font-size: var(--smallTextSize);
+    text-align: right;
+}
+
+.actionContainer {
+    background-color: var(--mainText);
+    padding: 4em 0;
+    display: flex;
+    justify-content: center;
+}
+
+.actionDiv {
+    background-color: var(--ourblue);
+    width: 70%;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.actionTextDiv {
+    color: var(--mainText);
 }
