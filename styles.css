@@ -147,7 +147,7 @@
 .quoteSource {
     color: var(--darko);
     font-weight: 900;
-    font-size: var(--smallTextSize);
+    font-size: 24px;
     text-align: right;
 }
 
@@ -163,9 +163,44 @@
     width: 70%;
     display: flex;
     align-items: center;
-    padding: 0 8%;
+    padding: 2.2rem 8%;
+    border-radius: 0.6em;
 }
 
 .actionTextDiv {
     color: var(--mainText);
+}
+
+.actionSubject {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.actionButtonDiv {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.actionButton {
+    background-color: transparent;
+    border: 2px solid var(--mainText);
+    border-radius: 0.4em;
+    font-size: var(--smallTextSize);
+    font-weight: 900;
+    color: var(--mainText);
+    padding: 0.3em 1.6em;
+}
+
+.footer {
+    background-color: var(--darko);
+    padding: 2.4em 0;
+    display: flex;
+    justify-content: center;
+    font-size: var(--smallTextSize);
+    color: var(--mainText);
+}
+
+.copyright {
+    margin: 0 0.5em;
 }
